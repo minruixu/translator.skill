@@ -1,0 +1,3 @@
+# No external dependencies required.
+# Glossary cache and translation history use pure JSON (stdlib only).
+# Web search for terminology is handled by the LLM's built-in tools.

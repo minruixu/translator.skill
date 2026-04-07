@@ -1,0 +1,29 @@
+# Persistent cache (local data, not committed)
+cache/glossary/*.json
+cache/history/*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporary
+/tmp/
+*.tmp
